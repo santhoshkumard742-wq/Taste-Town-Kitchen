@@ -6,9 +6,9 @@ import { ArrowRight, Star, Truck, ChefHat } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-stone-50 pt-20">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-stone-50 pt-32 pb-20">
       <div className="absolute top-0 right-0 w-1/2 h-full bg-red-50 hidden lg:block rounded-l-[100px] z-0" />
-      
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <motion.div
@@ -27,7 +27,7 @@ const Hero: React.FC = () => {
             <p className="text-lg text-stone-600 mb-10 max-w-lg leading-relaxed">
               Experience the perfect blend of local fresh ingredients and world-class culinary skills. From our kitchen to your doorstep in 30 minutes.
             </p>
-            
+
             <div className="flex flex-col sm:flex-row gap-4">
               <motion.button
                 whileHover={{ scale: 1.05 }}
@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
                 View Menu
               </motion.button>
             </div>
-            
+
             <div className="mt-12 flex items-center gap-8">
               <div>
                 <span className="block text-2xl font-bold text-stone-900">12k+</span>
